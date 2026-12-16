@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+  <rect width="820" height="360" rx="24" fill="#04211c"/>
+  <text x="48" y="58" fill="#eafff8" font-size="26" font-weight="bold" font-family="sans-serif">ARA 113 · Testes do Zero</text>
+  <text x="48" y="86" fill="#7fd8c8" font-size="15" font-family="sans-serif">suíte da demonstração — 5/6 verdes (83%), 1 vermelho de propósito</text>
+  <text x="48" y="142" fill="#c9f5ec" font-size="16" font-family="sans-serif">casos na suíte</text>
+  <rect x="300" y="120" width="430" height="30" rx="15" fill="#2dd4bf"/>
+  <text x="742" y="142" fill="#eafff8" font-size="18" font-weight="bold" font-family="sans-serif">6</text>
+  <text x="48" y="206" fill="#c9f5ec" font-size="16" font-family="sans-serif">verdes (passaram)</text>
+  <rect x="300" y="184" width="358" height="30" rx="15" fill="#b6ff3c"/>
+  <text x="670" y="206" fill="#eafff8" font-size="18" font-weight="bold" font-family="sans-serif">5</text>
+  <text x="48" y="270" fill="#c9f5ec" font-size="16" font-family="sans-serif">vermelhos (falharam)</text>
+  <rect x="300" y="248" width="72" height="30" rx="15" fill="#ff5470"/>
+  <text x="384" y="270" fill="#eafff8" font-size="18" font-weight="bold" font-family="sans-serif">1</text>
+</svg>
