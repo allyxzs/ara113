@@ -1,0 +1,8 @@
+{
+  "casos": [
+    { "nome": "soma de dois positivos", "operacao": "soma", "entradas": [2, 3], "esperado": 5 },
+    { "nome": "média de três notas", "operacao": "media", "entradas": [7, 8, 9], "esperado": 8 },
+    { "nome": "sete é ímpar", "operacao": "ehPar", "entradas": [7], "esperado": false },
+    { "nome": "saudação com nome", "operacao": "saudacao", "entradas": ["Ana"], "esperado": "Olá, Ana!" }
+  ]
+}
